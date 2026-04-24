@@ -15,12 +15,19 @@ sales_id, product, retailer, state, gender, units_sold, total_sales, discount_am
 
 ## Folder Structure  
 BRD/
+
 FRD/
+
 Data/
+
 Visuals/
+
 PowerBI/
+
 Reports/
+
 Scripts/
+
 README.md
 
 ## Steps to Reproduce  
