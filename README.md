@@ -14,15 +14,14 @@ sales_id, product, retailer, state, gender, units_sold, total_sales, discount_am
 
 
 ## Folder Structure  
-│
-├── BRD/
-├── FRD/
-├── Data/
-├── Visuals/
-├── PowerBI/
-├── Reports/
-├── Scripts/
-└── README.md
+BRD/
+FRD/
+Data/
+Visuals/
+PowerBI/
+Reports/
+Scripts/
+README.md
 
 ## Steps to Reproduce  
 1. Assess and clean dataset using Power Query  
