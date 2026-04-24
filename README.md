@@ -20,13 +20,9 @@ FRD/
 
 Data/
 
-Visuals/
-
 PowerBI/
 
 Reports/
-
-Scripts/
 
 README.md
 
